@@ -23,7 +23,7 @@ export const experience: Job[] = [
     company: { en: 'Spatial Creative Intelligence & Interaction (SCII) · HKUST (Guangzhou)', zh: '香港科技大学（广州）· 空间创意智能与交互（SCII）研究组' },
     url: 'https://deardeer.github.io/group.html',
     role: { en: 'Research Assistant · Visualization', zh: '科研助理 · 可视化' },
-    place: { en: 'Remote', zh: '远程' },
+    place: '',
     start: 'Dec 2026',
     end: 'Present',
     bullets: [
@@ -39,9 +39,8 @@ export const experience: Job[] = [
     start: 'Jul 2026',
     end: 'Sep 2026',
     bullets: [
-      { en: 'Led 3D measurement and visualization for [moisture-responsive wooden helices](/projects/rgbd-motion-tracking) in a 5–6-person team.', zh: '在 5–6 人团队中负责[湿度响应木质螺旋结构](/projects/rgbd-motion-tracking)的三维测量与可视化。' },
-      { en: 'Combined dual-camera and RGB-D recordings with CoTracker3 and template matching. Used reconstructed trajectories to compare path length, velocity, and swept area.', zh: '结合双相机、RGB-D、CoTracker3 和模板匹配恢复运动轨迹，比较路径长度、速度和扫掠面积。' },
-      { en: 'Continued supporting the project remotely after the on-site internship.', zh: '线下实习结束后继续远程支持项目。' },
+      { en: 'Combined dual-camera/RGB-D imaging with CoTracker3 and template matching to reconstruct 3D motion trajectories of [moisture-responsive wooden helices](/projects/rgbd-motion-tracking), addressing depth discontinuities, missing points, and tracking noise.', zh: '结合双相机／RGB-D、CoTracker3 和模板匹配，重建[湿度响应木质螺旋结构](/projects/rgbd-motion-tracking)的三维运动轨迹，处理深度跳变、缺失点与追踪噪声。' },
+      { en: 'Analyzed path length, velocity, and swept area to compare structural behavior and support entanglement analysis.', zh: '分析路径长度、速度与扫掠面积，比较结构运动行为并支持缠绕分析。' },
     ],
   },
   {

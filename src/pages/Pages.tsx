@@ -77,7 +77,7 @@ export function PaperRoll() {
             </h2>
             <p className="job__line">
               <span>
-                {t(job.role, lang)} · {t(job.place, lang)}
+                {t(job.role, lang)}{t(job.place, lang) && <> · {t(job.place, lang)}</>}
               </span>
               <span>
                 {job.start} – {job.end}
