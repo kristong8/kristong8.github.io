@@ -20,6 +20,18 @@ const zju = 'https://www.zju.edu.cn/english/'
 
 export const experience: Job[] = [
   {
+    company: { en: 'Spatial Creative Intelligence & Interaction (SCII) · HKUST (Guangzhou)', zh: '香港科技大学（广州）· 空间创意智能与交互（SCII）研究组' },
+    url: 'https://deardeer.github.io/group.html',
+    role: { en: 'Research Assistant · Visualization', zh: '科研助理 · 可视化' },
+    place: { en: 'Remote', zh: '远程' },
+    start: 'Dec 2026',
+    end: 'Present',
+    bullets: [
+      { en: 'Working with Prof. Min Lu in Computational Media and Arts.', zh: '在计算媒体与艺术方向开展科研，由陆旻教授指导。' },
+      { en: 'Developing a dynamic-query snapping prototype.', zh: '正在开发动态查询吸附原型。' },
+    ],
+  },
+  {
     company: { en: 'Guanyun Wang’s Lab · Zhejiang University', zh: '浙江大学 · 王冠云课题组' },
     url: 'https://design.zju.edu.cn/guanyunlab',
     role: { en: 'Undergraduate Researcher · 3D Vision & Motion Analysis', zh: '本科科研实习 · 三维视觉与运动分析' },
