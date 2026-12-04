@@ -49,7 +49,7 @@ export const experience: Job[] = [
     role: { en: 'Undergraduate Researcher · Network Inference & Model Evaluation', zh: '本科科研 · 调控网络推断与模型评估' },
     place: { en: 'Hangzhou', zh: '杭州' },
     start: 'Jun 2026',
-    end: 'Present',
+    end: 'Sep 2026',
     bullets: [
       { en: 'Built the preprocessing, inference, and validation workflow for a [cross-tissue network study](/projects/network-inference). Compared GENIE3, CLR, PIDC, and WGCNA.', zh: '为[跨组织调控网络研究](/projects/network-inference)搭建预处理、推断和验证流程，比较 GENIE3、CLR、PIDC 和 WGCNA。' },
       { en: 'Evaluated the inferred networks on simulated data and assessed them against motif and trait annotations.', zh: '用模拟数据评估推断方法，再结合基序与性状注释检查推断结果。' },

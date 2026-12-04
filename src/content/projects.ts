@@ -293,7 +293,7 @@ export const projects: Project[] = [
     title: 'Cross-Tissue Network Inference',
     shortTitle: text('Networks', '调控网络'),
     org: 'Zhejiang University · Qishan Wang',
-    period: 'Jun 2026–present',
+    period: 'Jun–Sep 2026',
     pitch: text('Compared inference methods for gene regulatory networks across tissues, pairing simulation benchmarks with biological evidence.', '比较跨组织的基因调控网络推断方法，结合模拟基准和生物学证据评估结果。'),
     cover: photo('grn-five-tissue-overlap.webp', 'Jaccard overlap of the top 10,000 GENIE3 edges between five pig tissues'),
     slides: [{
